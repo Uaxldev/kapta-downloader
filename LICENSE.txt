@@ -1,0 +1,41 @@
+CONTRATO DE LICENÇA DE USO — KAPTA
+© 2026 Axl dev. Todos os direitos reservados.
+
+Leia antes de instalar. Ao instalar ou usar o Kapta, você concorda com este contrato.
+
+1. LICENÇA
+   O Kapta é licenciado, não vendido. Axl dev concede a você uma licença
+   pessoal, gratuita, não exclusiva e intransferível para instalar e usar o
+   Kapta em seus próprios dispositivos.
+
+2. PROPRIEDADE
+   O Kapta, seu nome, seu ícone, sua interface e seu código são de autoria e
+   propriedade de Axl dev, protegidos por direitos autorais.
+
+3. O QUE VOCÊ NÃO PODE FAZER
+   Sem autorização por escrito de Axl dev, você não pode:
+   - copiar, revender ou redistribuir o Kapta como se fosse seu;
+   - alterar, descompilar, desmontar ou fazer engenharia reversa do programa,
+     salvo na medida em que a lei não permita essa proibição;
+   - remover ou esconder os avisos de autoria e os créditos.
+
+4. COMPONENTES DE TERCEIROS
+   O Kapta baixa e utiliza programas de código aberto (yt-dlp, FFmpeg, Deno,
+   Electron), cada um com a sua própria licença, que continua valendo. Este
+   contrato não se aplica a esses componentes.
+
+5. USO RESPONSÁVEL
+   Você é o único responsável pelo uso do Kapta. Baixe apenas conteúdos seus,
+   livres ou para os quais você tenha permissão, e respeite os direitos
+   autorais e os termos dos sites de onde baixa.
+
+6. SEM GARANTIA
+   O Kapta é fornecido "como está", sem garantia de qualquer tipo. Axl dev não
+   se responsabiliza por danos, perdas de dados ou pelo uso indevido do
+   programa.
+
+7. ENCERRAMENTO
+   Esta licença termina se você descumprir qualquer item acima. Nesse caso,
+   desinstale o Kapta.
+
+Kapta — por Axl dev.
